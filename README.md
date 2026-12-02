@@ -165,6 +165,12 @@ common résumé or its own (for applications tailored per company), plus an opti
 letter. Follow-up questions and feedback for those questions take the posting and these
 documents into account. Both are stored locally and their text is sent to the LLM for those requests.
 
+### Recommending the app
+"Recommend this app" under Settings copies a link to the app's page on
+[sosmy.app](https://sosmy.app/interview/) in your language. The link carries `utm_` parameters that
+tell the site's analytics the visit came from the app; nothing in it says who shared it, and
+copying it sends nothing.
+
 ## Run from source
 You need [uv](https://docs.astral.sh/uv/) and Node.js. Run the backend and frontend in separate
 terminals, then open http://localhost:5173.
