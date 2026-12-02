@@ -242,6 +242,11 @@ const id: Record<keyof typeof en, string> = {
   'settings.saved': 'Tersimpan. Model sudah menjawab permintaan uji, jadi semuanya siap.',
   'settings.testFailed': 'Tersimpan, tetapi permintaan uji gagal. {error}',
   'settings.removeFailed': 'Gagal membuang: {error}',
+  'settings.share': 'Rekomendasikan aplikasi ini',
+  'settings.shareBody': 'Suka SOS My Interview? Salin tautannya dan kirim ke orang lain yang juga sedang mempersiapkan wawancara.',
+  'settings.shareCopy': 'Salin tautan',
+  'settings.shareCopied': 'Tautan disalin',
+  'settings.shareFailed': 'Gagal menyalin tautan. Pilih alamat di atas lalu salin.',
   'settings.openSource': 'Open source',
   'settings.openSourceBody':
     'SOS My Interview adalah perangkat lunak open source berlisensi MIT, dan dibuat dengan karya-karya di bawah ini.',

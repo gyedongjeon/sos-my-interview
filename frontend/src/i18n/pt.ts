@@ -242,6 +242,11 @@ const pt: Record<keyof typeof en, string> = {
   'settings.saved': 'Salvo. O modelo respondeu a um pedido de teste, então está tudo pronto.',
   'settings.testFailed': 'Salvo, mas o pedido de teste falhou. {error}',
   'settings.removeFailed': 'Não foi possível remover: {error}',
+  'settings.share': 'Recomendar este app',
+  'settings.shareBody': 'Está gostando do SOS My Interview? Copie o link e envie para alguém que também está se preparando para uma entrevista.',
+  'settings.shareCopy': 'Copiar link',
+  'settings.shareCopied': 'Link copiado',
+  'settings.shareFailed': 'Não foi possível copiar o link. Selecione o endereço acima e copie.',
   'settings.openSource': 'Código aberto',
   'settings.openSourceBody':
     'O SOS My Interview é um software de código aberto sob a licença MIT. Ele foi construído com os projetos abaixo.',
