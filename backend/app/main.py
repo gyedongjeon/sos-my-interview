@@ -16,6 +16,7 @@ from .evaluate import Feedback, SpeakingFeedback, evaluate, evaluate_speaking
 from .follow_up import generate_follow_up
 from .llm import LLMError
 from .models import router as models_router
+from .other_apps import router as other_apps_router
 from .paths import FRONTEND_DIST
 from .settings import router as settings_router
 from .speech import synthesize
@@ -33,6 +34,7 @@ app = FastAPI(title="sos-my-interview", lifespan=lifespan)
 app.include_router(attempts_router)
 app.include_router(background_router)
 app.include_router(models_router)
+app.include_router(other_apps_router)
 app.include_router(settings_router)
 
 

@@ -20,7 +20,7 @@ and what you said.
 - **Pages and feedback in your language**: menus, buttons, and feedback in Korean, Japanese, Chinese, Spanish, and more; questions and model answers stay in English.
 - **Questions for the job you want**: add a job posting (link or text) and your résumé to get questions written for that role.
 - **History**: every answer is kept with its transcript, scores, and recording, so you can see how you improve.
-- **Private by default**: speech-to-text and the interviewer's voice run locally, and your data stays on your computer. Only what the feedback needs goes to the LLM provider you choose, with your own API key: your answers (text, and audio for pronunciation scoring) and the résumé and job postings you add.
+- **Private by default**: speech-to-text and the interviewer's voice run locally, and your data stays on your computer. Only what the feedback needs goes to the LLM provider you choose, with your own API key: your answers (text, and audio for pronunciation scoring) and the résumé and job postings you add. Opening Settings loads the list of the other SOS apps from sosmy.app, which says nothing about you but, like any request, shows it your IP address.
 
 The app runs locally for a single user; there is no account, server, or deployment.
 
@@ -170,6 +170,14 @@ documents into account. Both are stored locally and their text is sent to the LL
 [sosmy.app](https://sosmy.app/interview/) in your language. The link carries `utm_` parameters that
 tell the site's analytics the visit came from the app; nothing in it says who shared it, and
 copying it sends nothing.
+
+### Other SOS apps
+Settings also shows the other apps of the series, in your language. The backend reads the list
+and the icons from `https://sosmy.app/api/v1/apps/<locale>.json`, once per language until the app
+is closed, so a new app appears without an update of this one. The request carries no cookies and
+no identifier, only the app's name. Nothing is asked before a model is set up, and without a
+connection the section is left out. The links carry the same kind of `utm_` parameters, with
+`utm_campaign=app_list`.
 
 ## Run from source
 You need [uv](https://docs.astral.sh/uv/) and Node.js. Run the backend and frontend in separate

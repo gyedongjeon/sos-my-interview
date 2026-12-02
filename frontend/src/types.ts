@@ -147,3 +147,15 @@ export interface VoiceStatus {
   label: string
   chosen: boolean
 }
+
+/** Another app of the SOS series, as the site describes it. */
+export interface OtherApp {
+  slug: string
+  name: string
+  tagline: string
+  summary: string
+  url: string
+  /** The image itself (a data address); null when it could not be loaded. */
+  icon: string | null
+  platforms: string[]
+}
