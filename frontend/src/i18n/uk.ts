@@ -241,6 +241,11 @@ const uk: Record<keyof typeof en, string> = {
   'settings.saved': 'Збережено. Модель відповіла на пробний запит, тож усе готово.',
   'settings.testFailed': 'Збережено, але пробний запит не вдався. {error}',
   'settings.removeFailed': 'Не вдалося видалити: {error}',
+  'settings.share': 'Порекомендувати застосунок',
+  'settings.shareBody': 'Подобається SOS My Interview? Скопіюйте посилання й надішліть його тому, хто теж готується до співбесіди.',
+  'settings.shareCopy': 'Скопіювати посилання',
+  'settings.shareCopied': 'Посилання скопійовано',
+  'settings.shareFailed': 'Не вдалося скопіювати посилання. Виділіть адресу вище та скопіюйте її.',
   'settings.openSource': 'Відкритий код',
   'settings.openSourceBody':
     'SOS My Interview — програма з відкритим кодом за ліцензією MIT. Її створено з використанням перелічених нижче розробок.',

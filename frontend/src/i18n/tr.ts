@@ -240,6 +240,11 @@ const tr: Record<keyof typeof en, string> = {
   'settings.saved': 'Kaydedildi. Model bir test isteğini yanıtladı; her şey hazır.',
   'settings.testFailed': 'Kaydedildi ama test isteği başarısız oldu. {error}',
   'settings.removeFailed': 'Kaldırılamadı: {error}',
+  'settings.share': 'Bu uygulamayı öner',
+  'settings.shareBody': 'SOS My Interview hoşuna gitti mi? Bağlantıyı kopyalayıp mülakata hazırlanan birine gönder.',
+  'settings.shareCopy': 'Bağlantıyı kopyala',
+  'settings.shareCopied': 'Bağlantı kopyalandı',
+  'settings.shareFailed': 'Bağlantı kopyalanamadı. Yukarıdaki adresi seçip kopyala.',
   'settings.openSource': 'Açık kaynak',
   'settings.openSourceBody':
     'SOS My Interview, MIT Lisansı altında açık kaynaklı bir uygulamadır. Aşağıdaki çalışmalar kullanılarak geliştirilmiştir.',
