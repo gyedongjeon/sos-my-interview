@@ -18,7 +18,7 @@ cat <<NOTES
    \`\`\`
 3. The first launch after installing or updating downloads Python and the Python packages, so it needs an internet connection and can take a few minutes. Nothing else has to be installed.
 
-Already have the app? From version 0.3.0 on it offers new versions by itself at startup (or choose **SOS My Interview → Check for Updates…**), so there is no need to download anything here. The \`.zip\` file is what the app uses for that.
+Already have the app? From version 0.9.1 on it installs new versions by itself when you accept the offer at startup (or choose **SOS My Interview → Check for Updates…**), so there is no need to download anything here. The \`.zip\` file is what the app uses for that. **Version 0.9.0 or older cannot install this update by itself**, because the project moved to a new address: install it once by hand with the steps above. Your interviews and settings are kept.
 
 ## Install (Windows, 64-bit)
 1. Download \`SOS-My-Interview-Setup-${tag#v}.exe\` below and run it. It is added to this page a few minutes after the macOS files.
