@@ -79,6 +79,10 @@ From version 0.3.0 on, the app asks GitHub for the latest release when it starts
 newer one, it offers to update: one click downloads it, replaces the app, and opens it again, with
 your interviews and settings kept. You can also choose **SOS My Interview → Check for Updates…**.
 
+Version 0.9.0 and older cannot install newer versions by themselves, because the project moved to a
+new address. Install the [latest release](https://github.com/sosmyapp/sos-my-interview/releases/latest)
+once by hand; your interviews and settings are kept, and later updates work in the app again.
+
 - The download is checked against the SHA-256 that GitHub reports for the release file, and only
   files from this repository's releases are accepted. The app is not signed by Apple, so that
   check, not an Apple signature, is what the update relies on.
