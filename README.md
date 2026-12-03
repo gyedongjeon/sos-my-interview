@@ -2,8 +2,8 @@
 
 **English** | [한국어](README.ko.md)
 
-[![Release](https://img.shields.io/github/v/release/gyedongjeon/sos-my-interview)](https://github.com/gyedongjeon/sos-my-interview/releases/latest)
-[![CI](https://github.com/gyedongjeon/sos-my-interview/actions/workflows/ci.yml/badge.svg)](https://github.com/gyedongjeon/sos-my-interview/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/sosmyapp/sos-my-interview)](https://github.com/sosmyapp/sos-my-interview/releases/latest)
+[![CI](https://github.com/sosmyapp/sos-my-interview/actions/workflows/ci.yml/badge.svg)](https://github.com/sosmyapp/sos-my-interview/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Interview coming up? A mock interview app for practising job interviews **in English**, running on
@@ -26,7 +26,7 @@ The app runs locally for a single user; there is no account, server, or deployme
 
 ## Install
 Installers for **Apple Silicon Macs** and **64-bit Windows** are attached to each
-[release](https://github.com/gyedongjeon/sos-my-interview/releases/latest).
+[release](https://github.com/sosmyapp/sos-my-interview/releases/latest).
 
 ### macOS
 

@@ -2,7 +2,7 @@
 
 [English](README.md) | **한국어**
 
-[![Release](https://img.shields.io/github/v/release/gyedongjeon/sos-my-interview)](https://github.com/gyedongjeon/sos-my-interview/releases/latest)
+[![Release](https://img.shields.io/github/v/release/sosmyapp/sos-my-interview)](https://github.com/sosmyapp/sos-my-interview/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 면접이 코앞인가요? **영어 면접**을 내 컴퓨터에서 연습하는 모의 면접 앱입니다. 면접관이 질문을 소리 내어
@@ -23,10 +23,10 @@
 계정 가입이나 서버가 없는 1인용 앱입니다.
 
 ## 설치
-**Apple Silicon Mac**과 **64비트 Windows**용 설치 파일을 [최신 릴리스](https://github.com/gyedongjeon/sos-my-interview/releases/latest)에서 받을 수 있습니다.
+**Apple Silicon Mac**과 **64비트 Windows**용 설치 파일을 [최신 릴리스](https://github.com/sosmyapp/sos-my-interview/releases/latest)에서 받을 수 있습니다.
 
 ### macOS
-1. [최신 릴리스](https://github.com/gyedongjeon/sos-my-interview/releases/latest)에서 `.dmg` 파일을 내려받아 열고, 앱을 Applications 폴더로 끌어다 놓습니다.
+1. [최신 릴리스](https://github.com/sosmyapp/sos-my-interview/releases/latest)에서 `.dmg` 파일을 내려받아 열고, 앱을 Applications 폴더로 끌어다 놓습니다.
 2. Apple 개발자 인증서로 서명되지 않은 앱이라 처음에는 macOS가 실행을 막습니다. 터미널에서 아래 명령을 한 번 실행한 뒤 앱을 엽니다.
    ```bash
    xattr -cr "/Applications/SOS My Interview.app"
